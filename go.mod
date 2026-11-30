@@ -2,7 +2,7 @@ module github.com/hairyhenderson/gomplate/v5
 
 go 1.27.2
 
-toolchain go1.27.3
+toolchain go1.27.4
 
 require (
 	cuelang.org/go v0.15.3
